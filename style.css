@@ -69,11 +69,11 @@ a {
   font-weight: 600;
   padding: 8px 14px;
   border-radius: 6px;
-  background: rgba(255,255,255,0.2);
+  background: rgba(32, 99, 214, 0.868);
   transition: 0.3s;
 }
 
 a:hover {
   background: white;
-  color: #5a67d8;
+  color: #56a230;
 }
